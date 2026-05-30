@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Passaporte Santa Catarina</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="checkout-body">
+  <header class="checkout-header">
+    <a class="brand" href="index.html"><span class="brand-mark">SC</span><span><strong>Passaporte</strong><small>Santa Catarina</small></span></a>
+    <a href="index.html">Continuar comprando</a>
+  </header>
+  <main class="checkout-page">
+    <h1>Finalizar compra</h1>
+    <form class="checkout-grid" data-checkout-form>
+      <div class="checkout-forms">
+        <fieldset><legend>Dados pessoais</legend><label>Nome completo<input name="name" autocomplete="name" required></label><label>E-mail<input type="email" name="email" autocomplete="email" required></label><label>Telefone<input name="phone" autocomplete="tel" required></label><label>CPF<input name="cpf" placeholder="000.000.000-00" required></label></fieldset>
+        <fieldset><legend>Entrega</legend><label>CEP<input name="zip" data-cep placeholder="89010000" required></label><label>Endereço<input name="address" data-address required></label><label>Número<input name="number" required></label><label>Bairro<input name="district" data-district required></label><label>Cidade<input name="city" data-city required></label><label>Estado<input name="state" data-state maxlength="2" required></label><p class="form-note" data-cep-feedback>Digite o CEP para preencher o endereço.</p></fieldset>
+        <fieldset><legend>Pagamento</legend><div class="pay-options"><label><input type="radio" name="payment" checked> Pix</label><label><input type="radio" name="payment"> Cartão</label><label><input type="radio" name="payment"> Boleto</label></div><p class="form-note">Ambiente preparado para integração com pagamento real.</p></fieldset>
+      </div>
+      <aside class="summary"><h2>Resumo</h2><div data-checkout-items></div><div class="summary-line"><span>Subtotal</span><strong data-checkout-subtotal>R$ 0,00</strong></div><div class="summary-line"><span>Frete</span><strong>Grátis</strong></div><div class="summary-total"><span>Total</span><strong data-checkout-total>R$ 0,00</strong></div><button class="button primary full" type="submit">Confirmar pedido</button></aside>
+    </form>
+  </main>
+</body>
+</html>
